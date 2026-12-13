@@ -1049,3 +1049,14 @@ a {
     min-height: 0;
   }
 }
+
+/* Data from vajeyab-data */
+.word-card { position: relative; }
+.word-pron { font-size: 0.8rem; font-weight: 400; opacity: 0.6; margin-inline-start: 0.4rem; }
+.word-meaning-en, .word-english { text-align: left; }
+.word-english { font-size: 0.85rem; opacity: 0.65; margin-top: 0.35rem; }
+.status-tag { display: inline-block; margin-top: 0.75rem; font-size: 0.7rem; padding: 0.15rem 0.55rem; border-radius: 999px; border: 1px dashed currentColor; opacity: 0.55; }
+.load-more { grid-column: 1 / -1; justify-self: center; padding: 0.7rem 1.4rem; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.load-more:hover { opacity: 0.75; }
+.footer-license { font-size: 0.8rem; opacity: 0.75; }
+.footer-license a { color: inherit; text-decoration: underline; }

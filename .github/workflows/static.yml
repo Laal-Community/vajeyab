@@ -1,10 +1,15 @@
-
 name: Deploy to GitHub Pages
 
+# The words come from Dari-Community/vajeyab-data. Each deploy builds that repo
+# and copies its dist/ into ./data/, so new or fixed entries appear on the site.
 on:
   push:
     branches:
       - main
+  schedule:
+    - cron: "0 */6 * * *" # pick up data changes every 6 hours
+  repository_dispatch:
+    types: [data-updated] # instant update, if vajeyab-data is given a token to send it
   workflow_dispatch:
 
 permissions:
@@ -12,17 +17,45 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout site
         uses: actions/checkout@v4
+
+      - name: Checkout data
+        uses: actions/checkout@v4
+        with:
+          repository: Dari-Community/vajeyab-data
+          path: _data
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate and build data
+        working-directory: _data
+        run: |
+          npm ci
+          npm run validate
+          npm run build
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data
+          cp index.html app.js styles.css _site/
+          cp _data/dist/*.json _site/data/
+          cp _data/LICENSE _site/data/LICENSE.txt
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: build
