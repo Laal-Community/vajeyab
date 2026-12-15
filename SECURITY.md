@@ -14,7 +14,7 @@ Use GitHub's private vulnerability reporting feature, if it is enabled for this 
 
 This allows you to report vulnerabilities privately to the maintainers.
 
-If private vulnerability reporting is unavailable, contact the repository maintainers through an official contact channel listed in the repository or the Dari Community GitHub organization.
+If private vulnerability reporting is unavailable, contact the repository maintainers through an official contact channel listed in the repository or the Laal Community GitHub organization.
 
 ## Please Do Not
 

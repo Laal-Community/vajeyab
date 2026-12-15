@@ -1,6 +1,6 @@
 name: Deploy to GitHub Pages
 
-# The words come from Dari-Community/vajeyab-data. Each deploy builds that repo
+# The words come from Laal-Community/vajeyab-data. Each deploy builds that repo
 # and copies its dist/ into ./data/, so new or fixed entries appear on the site.
 on:
   push:
@@ -31,7 +31,7 @@ jobs:
       - name: Checkout data
         uses: actions/checkout@v4
         with:
-          repository: Dari-Community/vajeyab-data
+          repository: Laal-Community/vajeyab-data
           path: _data
 
       - uses: actions/setup-node@v4

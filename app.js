@@ -1,4 +1,4 @@
-// Vajeyab loads its words from the Dari-Community/vajeyab-data repository.
+// Vajeyab loads its words from the Laal-Community/vajeyab-data repository.
 // The deploy workflow builds that repo and copies dist/ into ./data/.
 const DATA_URL = "data/vajeyab.json";
 const PAGE_SIZE = 60;
