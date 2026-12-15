@@ -1,7 +1,7 @@
-# Dari Community Restricted Use License (DCRUL)
+# Laal Community Restricted Use License (LCRUL)
 Version 1.0
 
-Copyright (c) 2026 Dari Community
+Copyright (c) 2026 Laal Community
 
 ## 1. Permission to Use
 
@@ -13,7 +13,7 @@ The source code is publicly available for inspection, learning, and understandin
 
 ## 3. Restrictions
 
-Without prior written permission from Dari Community, you may not:
+Without prior written permission from Laal Community, you may not:
 
 - Fork, clone, republish, or redistribute this project or substantial portions of its source code as an independent project.
 - Create, distribute, or publish modified, derivative, or substantially similar software products based on this project's source code, design, implementation, or distinctive components.
@@ -22,7 +22,7 @@ Without prior written permission from Dari Community, you may not:
 
 ## 4. Contributions
 
-Contributions may be submitted to the original Dari Community project through its designated contribution process.
+Contributions may be submitted to the original Laal Community project through its designated contribution process.
 
 Permission to modify the software is limited to work submitted to and incorporated into the original project, subject to the project's contribution guidelines.
 
@@ -30,7 +30,7 @@ This license does not grant permission to publish independent forks or distribut
 
 ## 5. Attribution and Branding
 
-The Dari Community name, branding, logos, and project identity may not be used to falsely imply endorsement, affiliation, or authorization.
+The Laal Community name, branding, logos, and project identity may not be used to falsely imply endorsement, affiliation, or authorization.
 
 ## 6. Ownership
 
@@ -46,7 +46,7 @@ This software is provided "AS IS", without warranty of any kind, express or impl
 
 ## 9. Permissions Beyond This License
 
-Requests for permissions beyond the scope of this license may be directed to Dari Community.
+Requests for permissions beyond the scope of this license may be directed to Laal Community.
 
 ---
 
